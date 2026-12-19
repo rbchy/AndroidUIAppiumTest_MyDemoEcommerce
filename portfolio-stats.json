@@ -1,0 +1,8 @@
+{
+  "name": "AndroidUIAppiumTest_MyDemoEcommerce",
+  "tests": 75,
+  "result": "75 / 75 · emulator",
+  "passed": 75,
+  "skipped": 0,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
